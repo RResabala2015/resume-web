@@ -47,4 +47,10 @@ Install it and run:
 ```bash
 npm install
 npm start
+
+```
+Linting checking syntax errors:
+
+```bash
+npx eslint .
 ```

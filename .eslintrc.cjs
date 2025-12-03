@@ -6,8 +6,9 @@ module.exports = {
       'plugin:@typescript-eslint/recommended',
       'plugin:react-hooks/recommended',
     ],
-    ignorePatterns: ['dist', '.eslintrc.cjs'],
+    ignorePatterns: ["src/**/*.test.ts",'dist/**', '.eslintrc.cjs','jest.config.cjs', 'node_modules/**', 'coverage/**'],
     parser: '@typescript-eslint/parser',
+    parserOptions: { "project": ["./tsconfig.json"] },
     plugins: ['react-refresh'],
     rules: {
       'react-refresh/only-export-components': [
